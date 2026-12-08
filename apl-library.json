@@ -1,0 +1,20 @@
+{
+  "name": "mempy_miladtsx",
+  "package": "mempy_miladtsx",
+  "version": "1.0.0",
+  "title": "مكتبة mempy_miladtsx — مكتبة mempy_miladtsx للغة APL للغة APL",
+  "description": "مكتبة mempy_miladtsx للغة APL. كلمات عربية للغة APL تلف حزمة mempy_miladtsx.",
+  "entry": "mempy_miladtsx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mempy_miladtsx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mempy_miladtsx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mempy_miladtsx"
+}
