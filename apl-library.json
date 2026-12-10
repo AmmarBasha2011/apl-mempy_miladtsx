@@ -3,7 +3,7 @@
  "package": "mempy_miladtsx",
  "version": "1.0.0",
  "title": "مكتبة mempy_miladtsx للغة APL",
- "description": "مكتبة mempy_miladtsx للغة APL. كلمات عربية للغة APL تلف حزمة mempy_miladtsx.",
+ "description": "مخزن بيانات في الذاكرة بأسماء عربية: جلب القيم وحذفها.",
  "entry": "mempy_miladtsx_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
